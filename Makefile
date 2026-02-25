@@ -406,6 +406,7 @@ europe: ; @$(MAKE) GAME_REGION=EUROPE
 sdl: ; @$(MAKE) PLATFORM=sdl
 
 sdl_win32:
+	python temp.py
 	@$(MAKE) PLATFORM=sdl_win32 CPU_ARCH=i386
 
 win32: ; @$(MAKE) PLATFORM=win32 CPU_ARCH=i386
