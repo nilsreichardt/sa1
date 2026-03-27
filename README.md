@@ -1,5 +1,7 @@
 # Sonic Advance (Europe)
 
+test
+
 This is a work in progress matching decompilation of Sonic Advance
 <p align="center">
   <a href="https://github.com/SAT-R/sa1/actions/workflows/build.yml"><img src="https://github.com/SAT-R/sa1/actions/workflows/build.yml/badge.svg" alt="CI status"></a>
